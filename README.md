@@ -8,7 +8,7 @@ TSE, Portal de Dados Abertos (arquivos gerados em 28/11/2026):
 - `detalhe_votacao_munzona_2026.zip` (recorte MG): aptos, comparecimento e votos válidos por cargo
 
 ## Arquivos
-- `dados/extrai_tse.py`: lê os CSVs do TSE e gera `dados/votacao_2026.json`
+- `dados/extrai_tse.py`: lê os CSVs do TSE e gera `dados/votacao_2026.json` (12 candidatos, incluindo Andréia de Jesus)
   (`python3 dados/extrai_tse.py <votacao_..._MG.csv> <detalhe_..._MG.csv> dados/votacao_2026.json`)
 - `dados/gera_csv.py`: gera `dados/votacao_deputados_mg_2026.csv`, base do dashboard
 - `dashboard/index.html`: código da página do dashboard

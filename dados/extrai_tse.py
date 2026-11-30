@@ -5,7 +5,7 @@ MUN = ['Viçosa','Teixeiras','Esmeraldas','São José da Varginha','Florestal','
 CANDS = {  # SQ_CANDIDATO -> (grupo)
  130002535363:'Parceiros',130002535279:'Parceiros',130002535303:'Parceiros',130002535315:'Parceiros',
  130002539490:'Potenciais',130002535347:'Potenciais',130002535320:'Potenciais',130002535319:'Potenciais',
- 130002535276:'Potenciais',130002539728:'Potenciais',130002535334:'Potenciais'}
+ 130002535276:'Potenciais',130002539728:'Potenciais',130002535334:'Potenciais',130002535371:'Potenciais'}
 v = pd.read_csv(votos_csv, sep=';', encoding='latin1', usecols=['CD_MUNICIPIO','NM_MUNICIPIO','DS_CARGO','SQ_CANDIDATO','NR_CANDIDATO','NM_URNA_CANDIDATO','SG_PARTIDO','SG_FEDERACAO','DS_SIT_TOT_TURNO','QT_VOTOS_NOMINAIS_VALIDOS'])
 v = v[v.DS_CARGO.isin(['Deputado Estadual','Deputado Federal'])]
 d = pd.read_csv(det_csv, sep=';', encoding='latin1')

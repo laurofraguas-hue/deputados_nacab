@@ -2,7 +2,7 @@
 import json, csv, pathlib
 base = pathlib.Path(__file__).parent
 d = json.load(open(base/'votacao_2026.json'))
-NOMES={'LENINHA':'Leninha','ROGÉRIO CORREIA':'Rogério Correia','PADRE JOÃO':'Padre João','BELLA GONÇALVES':'Bella Gonçalves','IZA LOURENÇA':'Iza Lourença','BEATRIZ CERQUEIRA':'Beatriz Cerqueira','ADRIANA SOUZA':'Adriana Souza','LOHANNA':'Lohanna','ANA PIMENTEL':'Ana Pimentel','DUDA SALABERT':'Duda Salabert','LELECO PIMENTEL':'Leleco Pimentel'}
+NOMES={'LENINHA':'Leninha','ROGÉRIO CORREIA':'Rogério Correia','PADRE JOÃO':'Padre João','BELLA GONÇALVES':'Bella Gonçalves','IZA LOURENÇA':'Iza Lourença','BEATRIZ CERQUEIRA':'Beatriz Cerqueira','ADRIANA SOUZA':'Adriana Souza','LOHANNA':'Lohanna','ANA PIMENTEL':'Ana Pimentel','DUDA SALABERT':'Duda Salabert','LELECO PIMENTEL':'Leleco Pimentel','ANDRÉIA DE JESUS':'Andréia de Jesus'}
 SIT={'ELEITO POR QP':'Eleito por QP','ELEITO POR MÉDIA':'Eleito por média','SUPLENTE':'Suplente','NÃO ELEITO':'Não eleito'}
 cols = ['cargo','grupo','candidato','numero','partido','situacao','municipio','votos','validos_cargo','posicao','candidatos_com_voto','aptos','comparecimento']
 with open(base/'votacao_deputados_mg_2026.csv','w',newline='') as f:

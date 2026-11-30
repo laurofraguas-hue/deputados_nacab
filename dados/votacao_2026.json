@@ -664,6 +664,94 @@
        "rank": 40
       }
      }
+    },
+    {
+     "nome": "ANDRÉIA DE JESUS",
+     "numero": 13050,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 61271,
+     "rank_estado": 56,
+     "mun": {
+      "Viçosa": {
+       "votos": 369,
+       "rank": 19
+      },
+      "Teixeiras": {
+       "votos": 30,
+       "rank": 27
+      },
+      "Esmeraldas": {
+       "votos": 259,
+       "rank": 29
+      },
+      "São José da Varginha": {
+       "votos": 2,
+       "rank": 76
+      },
+      "Florestal": {
+       "votos": 15,
+       "rank": 41
+      },
+      "Pará de Minas": {
+       "votos": 118,
+       "rank": 42
+      },
+      "Papagaios": {
+       "votos": 17,
+       "rank": 35
+      },
+      "Caetanópolis": {
+       "votos": 36,
+       "rank": 14
+      },
+      "Paraopeba": {
+       "votos": 128,
+       "rank": 7
+      },
+      "Pequi": {
+       "votos": 4,
+       "rank": 49
+      },
+      "Fortuna de Minas": {
+       "votos": 43,
+       "rank": 14
+      },
+      "Maravilhas": {
+       "votos": 4,
+       "rank": 58
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 166,
+       "rank": 10
+      },
+      "Dom Joaquim": {
+       "votos": 20,
+       "rank": 10
+      },
+      "Serro": {
+       "votos": 564,
+       "rank": 3
+      },
+      "Mariana": {
+       "votos": 335,
+       "rank": 19
+      },
+      "Araponga": {
+       "votos": 4,
+       "rank": 35
+      },
+      "Ervália": {
+       "votos": 34,
+       "rank": 34
+      },
+      "Muriaé": {
+       "votos": 174,
+       "rank": 34
+      }
+     }
     }
    ]
   },
