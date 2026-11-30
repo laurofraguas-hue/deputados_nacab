@@ -1,0 +1,221 @@
+cargo,grupo,candidato,numero,partido,situacao,municipio,votos,validos_cargo,posicao,candidatos_com_voto,aptos,comparecimento
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Minas Gerais,87792,11309326,23,939,16361188,12627167
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Viçosa,1070,42142,8,409,61609,47857
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Teixeiras,34,7242,24,200,10098,8123
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Esmeraldas,117,37086,44,531,56992,43358
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,São José da Varginha,2,2808,76,143,3988,3154
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Florestal,7,4957,70,220,6984,5450
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Pará de Minas,48,46378,78,428,67631,53206
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Papagaios,7,8896,58,188,11722,9690
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Caetanópolis,10,6545,36,187,8761,7177
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Paraopeba,148,14587,5,256,19694,16076
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Pequi,3,3160,61,134,3981,3348
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Fortuna de Minas,2,2284,65,137,3012,2482
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Maravilhas,10,4774,31,161,6311,5196
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Conceição do Mato Dentro,45,12019,24,293,19793,14000
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Dom Joaquim,4,2696,34,153,4273,3045
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Serro,29,9841,34,250,17103,11396
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Mariana,86,32561,42,396,52424,40170
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Araponga,52,4926,10,105,6500,5353
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Ervália,20,11173,41,211,16477,13215
+Deputado Estadual,Parceiros,Leninha,13456,PT,Eleito por QP,Muriaé,60,56528,50,352,78839,62983
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Minas Gerais,104524,11309326,12,939,16361188,12627167
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Viçosa,457,42142,16,409,61609,47857
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Teixeiras,23,7242,31,200,10098,8123
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Esmeraldas,300,37086,24,531,56992,43358
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,São José da Varginha,11,2808,25,143,3988,3154
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Florestal,78,4957,16,220,6984,5450
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Pará de Minas,267,46378,23,428,67631,53206
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Papagaios,23,8896,28,188,11722,9690
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Caetanópolis,43,6545,9,187,8761,7177
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Paraopeba,53,14587,19,256,19694,16076
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Pequi,5,3160,44,134,3981,3348
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Fortuna de Minas,10,2284,26,137,3012,2482
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Maravilhas,9,4774,34,161,6311,5196
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Conceição do Mato Dentro,94,12019,13,293,19793,14000
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Dom Joaquim,8,2696,19,153,4273,3045
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Serro,31,9841,31,250,17103,11396
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Mariana,434,32561,14,396,52424,40170
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Araponga,1,4926,59,105,6500,5353
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Ervália,39,11173,29,211,16477,13215
+Deputado Estadual,Potenciais,Iza Lourença,50099,PSOL,Eleito por QP,Muriaé,211,56528,31,352,78839,62983
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Minas Gerais,328402,11309326,2,939,16361188,12627167
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Viçosa,3244,42142,2,409,61609,47857
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Teixeiras,272,7242,7,200,10098,8123
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Esmeraldas,1356,37086,7,531,56992,43358
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,São José da Varginha,44,2808,11,143,3988,3154
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Florestal,250,4957,5,220,6984,5450
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Pará de Minas,1157,46378,7,428,67631,53206
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Papagaios,195,8896,8,188,11722,9690
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Caetanópolis,132,6545,5,187,8761,7177
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Paraopeba,332,14587,3,256,19694,16076
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Pequi,50,3160,7,134,3981,3348
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Fortuna de Minas,55,2284,10,137,3012,2482
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Maravilhas,74,4774,13,161,6311,5196
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Conceição do Mato Dentro,387,12019,4,293,19793,14000
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Dom Joaquim,38,2696,8,153,4273,3045
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Serro,460,9841,6,250,17103,11396
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Mariana,1555,32561,7,396,52424,40170
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Araponga,102,4926,7,105,6500,5353
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Ervália,409,11173,7,211,16477,13215
+Deputado Estadual,Potenciais,Beatriz Cerqueira,13123,PT,Eleito por QP,Muriaé,2845,56528,4,352,78839,62983
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Minas Gerais,85316,11309326,24,939,16361188,12627167
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Viçosa,442,42142,17,409,61609,47857
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Teixeiras,32,7242,26,200,10098,8123
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Esmeraldas,814,37086,9,531,56992,43358
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,São José da Varginha,11,2808,25,143,3988,3154
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Florestal,39,4957,27,220,6984,5450
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Pará de Minas,208,46378,33,428,67631,53206
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Papagaios,13,8896,42,188,11722,9690
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Caetanópolis,22,6545,19,187,8761,7177
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Paraopeba,64,14587,14,256,19694,16076
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Pequi,3,3160,61,134,3981,3348
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Fortuna de Minas,5,2284,41,137,3012,2482
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Maravilhas,12,4774,26,161,6311,5196
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Conceição do Mato Dentro,63,12019,21,293,19793,14000
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Dom Joaquim,12,2696,15,153,4273,3045
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Serro,63,9841,22,250,17103,11396
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Mariana,300,32561,20,396,52424,40170
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Araponga,7,4926,29,105,6500,5353
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Ervália,48,11173,21,211,16477,13215
+Deputado Estadual,Potenciais,Adriana Souza,13000,PT,Eleito por QP,Muriaé,163,56528,35,352,78839,62983
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Minas Gerais,59499,11309326,61,939,16361188,12627167
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Viçosa,2321,42142,5,409,61609,47857
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Teixeiras,99,7242,10,200,10098,8123
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Esmeraldas,88,37086,53,531,56992,43358
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,São José da Varginha,0,2808,144,143,3988,3154
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Florestal,1,4957,157,220,6984,5450
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Pará de Minas,24,46378,112,428,67631,53206
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Papagaios,18,8896,33,188,11722,9690
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Caetanópolis,14,6545,31,187,8761,7177
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Paraopeba,25,14587,35,256,19694,16076
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Pequi,1,3160,97,134,3981,3348
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Fortuna de Minas,44,2284,13,137,3012,2482
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Maravilhas,5,4774,53,161,6311,5196
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Conceição do Mato Dentro,27,12019,36,293,19793,14000
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Dom Joaquim,0,2696,154,153,4273,3045
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Serro,41,9841,27,250,17103,11396
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Mariana,1738,32561,5,396,52424,40170
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Araponga,178,4926,6,105,6500,5353
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Ervália,149,11173,12,211,16477,13215
+Deputado Estadual,Potenciais,Leleco Pimentel,13579,PT,Eleito por QP,Muriaé,122,56528,40,352,78839,62983
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Minas Gerais,185912,11380151,5,699,16361188,12627167
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Viçosa,780,42560,10,385,61609,47857
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Teixeiras,119,7244,11,166,10098,8123
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Esmeraldas,758,38187,8,440,56992,43358
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,São José da Varginha,27,2862,13,116,3988,3154
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Florestal,72,5018,10,182,6984,5450
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Pará de Minas,538,47110,12,397,67631,53206
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Papagaios,46,8953,18,171,11722,9690
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Caetanópolis,77,6338,10,183,8761,7177
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Paraopeba,171,14170,10,254,19694,16076
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Pequi,23,3170,13,117,3981,3348
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Fortuna de Minas,31,2304,15,117,3012,2482
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Maravilhas,14,4811,23,152,6311,5196
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Conceição do Mato Dentro,140,12238,11,261,19793,14000
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Dom Joaquim,41,2732,10,122,4273,3045
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Serro,207,9839,14,251,17103,11396
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Mariana,754,33602,6,378,52424,40170
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Araponga,42,4988,10,114,6500,5353
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Ervália,118,11121,10,186,16477,13215
+Deputado Federal,Parceiros,Rogério Correia,1313,PT,Eleito por QP,Muriaé,1434,56640,5,337,78839,62983
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Minas Gerais,86923,11380151,30,699,16361188,12627167
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Viçosa,3088,42560,5,385,61609,47857
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Teixeiras,141,7244,10,166,10098,8123
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Esmeraldas,214,38187,22,440,56992,43358
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,São José da Varginha,2,2862,53,116,3988,3154
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Florestal,4,5018,62,182,6984,5450
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Pará de Minas,32,47110,66,397,67631,53206
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Papagaios,5,8953,58,171,11722,9690
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Caetanópolis,2,6338,91,183,8761,7177
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Paraopeba,8,14170,68,254,19694,16076
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Pequi,3,3170,45,117,3981,3348
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Fortuna de Minas,3,2304,42,117,3012,2482
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Maravilhas,2,4811,71,152,6311,5196
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Conceição do Mato Dentro,128,12238,12,261,19793,14000
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Dom Joaquim,4,2732,39,122,4273,3045
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Serro,62,9839,26,251,17103,11396
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Mariana,1546,33602,4,378,52424,40170
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Araponga,275,4988,5,114,6500,5353
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Ervália,381,11121,7,186,16477,13215
+Deputado Federal,Parceiros,Padre João,1315,PT,Eleito por média,Muriaé,163,56640,33,337,78839,62983
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Minas Gerais,98750,11380151,23,699,16361188,12627167
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Viçosa,330,42560,17,385,61609,47857
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Teixeiras,20,7244,27,166,10098,8123
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Esmeraldas,399,38187,14,440,56992,43358
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,São José da Varginha,17,2862,18,116,3988,3154
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Florestal,85,5018,9,182,6984,5450
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Pará de Minas,228,47110,20,397,67631,53206
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Papagaios,34,8953,22,171,11722,9690
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Caetanópolis,132,6338,8,183,8761,7177
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Paraopeba,359,14170,5,254,19694,16076
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Pequi,22,3170,16,117,3981,3348
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Fortuna de Minas,127,2304,5,117,3012,2482
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Maravilhas,5,4811,42,152,6311,5196
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Conceição do Mato Dentro,258,12238,9,261,19793,14000
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Dom Joaquim,40,2732,11,122,4273,3045
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Serro,877,9839,3,251,17103,11396
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Mariana,296,33602,11,378,52424,40170
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Araponga,39,4988,11,114,6500,5353
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Ervália,26,11121,27,186,16477,13215
+Deputado Federal,Parceiros,Bella Gonçalves,1390,PT,Eleito por média,Muriaé,187,56640,26,337,78839,62983
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Minas Gerais,108182,11380151,18,699,16361188,12627167
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Viçosa,278,42560,20,385,61609,47857
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Teixeiras,50,7244,19,166,10098,8123
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Esmeraldas,170,38187,26,440,56992,43358
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,São José da Varginha,21,2862,15,116,3988,3154
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Florestal,215,5018,5,182,6984,5450
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Pará de Minas,1121,47110,5,397,67631,53206
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Papagaios,269,8953,6,171,11722,9690
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Caetanópolis,24,6338,22,183,8761,7177
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Paraopeba,67,14170,18,254,19694,16076
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Pequi,136,3170,5,117,3981,3348
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Fortuna de Minas,7,2304,29,117,3012,2482
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Maravilhas,109,4811,10,152,6311,5196
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Conceição do Mato Dentro,24,12238,41,261,19793,14000
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Dom Joaquim,15,2732,22,122,4273,3045
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Serro,33,9839,32,251,17103,11396
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Mariana,642,33602,7,378,52424,40170
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Araponga,10,4988,19,114,6500,5353
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Ervália,57,11121,19,186,16477,13215
+Deputado Federal,Potenciais,Lohanna,4350,PV,Eleito por QP,Muriaé,177,56640,27,337,78839,62983
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Minas Gerais,144496,11380151,8,699,16361188,12627167
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Viçosa,1573,42560,7,385,61609,47857
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Teixeiras,50,7244,19,166,10098,8123
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Esmeraldas,83,38187,46,440,56992,43358
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,São José da Varginha,11,2862,22,116,3988,3154
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Florestal,7,5018,42,182,6984,5450
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Pará de Minas,65,47110,49,397,67631,53206
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Papagaios,10,8953,43,171,11722,9690
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Caetanópolis,9,6338,38,183,8761,7177
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Paraopeba,75,14170,17,254,19694,16076
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Pequi,8,3170,25,117,3981,3348
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Fortuna de Minas,11,2304,21,117,3012,2482
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Maravilhas,5,4811,42,152,6311,5196
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Conceição do Mato Dentro,34,12238,28,261,19793,14000
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Dom Joaquim,9,2732,27,122,4273,3045
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Serro,11,9839,61,251,17103,11396
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Mariana,63,33602,35,378,52424,40170
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Araponga,20,4988,13,114,6500,5353
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Ervália,110,11121,11,186,16477,13215
+Deputado Federal,Potenciais,Ana Pimentel,1314,PT,Eleito por QP,Muriaé,931,56640,7,337,78839,62983
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Minas Gerais,229535,11380151,3,699,16361188,12627167
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Viçosa,1452,42560,8,385,61609,47857
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Teixeiras,72,7244,14,166,10098,8123
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Esmeraldas,537,38187,11,440,56992,43358
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,São José da Varginha,22,2862,14,116,3988,3154
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Florestal,124,5018,8,182,6984,5450
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Pará de Minas,756,47110,9,397,67631,53206
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Papagaios,53,8953,14,171,11722,9690
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Caetanópolis,165,6338,7,183,8761,7177
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Paraopeba,216,14170,7,254,19694,16076
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Pequi,21,3170,17,117,3981,3348
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Fortuna de Minas,13,2304,18,117,3012,2482
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Maravilhas,20,4811,21,152,6311,5196
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Conceição do Mato Dentro,218,12238,10,261,19793,14000
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Dom Joaquim,23,2732,14,122,4273,3045
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Serro,219,9839,12,251,17103,11396
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Mariana,1186,33602,5,378,52424,40170
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Araponga,11,4988,17,114,6500,5353
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Ervália,157,11121,9,186,16477,13215
+Deputado Federal,Potenciais,Duda Salabert,5050,PSOL,Eleito por QP,Muriaé,633,56640,9,337,78839,62983

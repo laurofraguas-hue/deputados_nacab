@@ -1,0 +1,1401 @@
+{
+ "meta": {
+  "fonte": "TSE – Portal de Dados Abertos: votacao_candidato_munzona_2026 e detalhe_votacao_munzona_2026 (arquivos gerados em 28/11/2026)",
+  "eleicao": "Eleições Gerais 2026 – 1º turno – 04/10/2026",
+  "municipios": [
+   "Viçosa",
+   "Teixeiras",
+   "Esmeraldas",
+   "São José da Varginha",
+   "Florestal",
+   "Pará de Minas",
+   "Papagaios",
+   "Caetanópolis",
+   "Paraopeba",
+   "Pequi",
+   "Fortuna de Minas",
+   "Maravilhas",
+   "Conceição do Mato Dentro",
+   "Dom Joaquim",
+   "Serro",
+   "Mariana",
+   "Araponga",
+   "Ervália",
+   "Muriaé"
+  ]
+ },
+ "cargos": {
+  "Deputado Estadual": {
+   "estado": {
+    "aptos": 16361188,
+    "comparecimento": 12627167,
+    "validos": 11309326,
+    "n_candidatos": 939
+   },
+   "municipios": {
+    "Viçosa": {
+     "aptos": 61609,
+     "comparecimento": 47857,
+     "validos": 42142,
+     "nominais": 38936,
+     "legenda": 3206,
+     "brancos": 3820,
+     "nulos": 1888,
+     "n_candidatos": 409
+    },
+    "Teixeiras": {
+     "aptos": 10098,
+     "comparecimento": 8123,
+     "validos": 7242,
+     "nominais": 6501,
+     "legenda": 741,
+     "brancos": 513,
+     "nulos": 368,
+     "n_candidatos": 200
+    },
+    "Esmeraldas": {
+     "aptos": 56992,
+     "comparecimento": 43358,
+     "validos": 37086,
+     "nominais": 34385,
+     "legenda": 2701,
+     "brancos": 4252,
+     "nulos": 2016,
+     "n_candidatos": 531
+    },
+    "São José da Varginha": {
+     "aptos": 3988,
+     "comparecimento": 3154,
+     "validos": 2808,
+     "nominais": 2621,
+     "legenda": 187,
+     "brancos": 231,
+     "nulos": 115,
+     "n_candidatos": 143
+    },
+    "Florestal": {
+     "aptos": 6984,
+     "comparecimento": 5450,
+     "validos": 4957,
+     "nominais": 4676,
+     "legenda": 281,
+     "brancos": 306,
+     "nulos": 187,
+     "n_candidatos": 220
+    },
+    "Pará de Minas": {
+     "aptos": 67631,
+     "comparecimento": 53206,
+     "validos": 46378,
+     "nominais": 43836,
+     "legenda": 2542,
+     "brancos": 3887,
+     "nulos": 2941,
+     "n_candidatos": 428
+    },
+    "Papagaios": {
+     "aptos": 11722,
+     "comparecimento": 9690,
+     "validos": 8896,
+     "nominais": 8348,
+     "legenda": 548,
+     "brancos": 532,
+     "nulos": 261,
+     "n_candidatos": 188
+    },
+    "Caetanópolis": {
+     "aptos": 8761,
+     "comparecimento": 7177,
+     "validos": 6545,
+     "nominais": 6166,
+     "legenda": 379,
+     "brancos": 352,
+     "nulos": 280,
+     "n_candidatos": 187
+    },
+    "Paraopeba": {
+     "aptos": 19694,
+     "comparecimento": 16076,
+     "validos": 14587,
+     "nominais": 13762,
+     "legenda": 825,
+     "brancos": 915,
+     "nulos": 573,
+     "n_candidatos": 256
+    },
+    "Pequi": {
+     "aptos": 3981,
+     "comparecimento": 3348,
+     "validos": 3160,
+     "nominais": 2966,
+     "legenda": 194,
+     "brancos": 122,
+     "nulos": 66,
+     "n_candidatos": 134
+    },
+    "Fortuna de Minas": {
+     "aptos": 3012,
+     "comparecimento": 2482,
+     "validos": 2284,
+     "nominais": 2119,
+     "legenda": 165,
+     "brancos": 136,
+     "nulos": 62,
+     "n_candidatos": 137
+    },
+    "Maravilhas": {
+     "aptos": 6311,
+     "comparecimento": 5196,
+     "validos": 4774,
+     "nominais": 4485,
+     "legenda": 289,
+     "brancos": 260,
+     "nulos": 162,
+     "n_candidatos": 161
+    },
+    "Conceição do Mato Dentro": {
+     "aptos": 19793,
+     "comparecimento": 14000,
+     "validos": 12019,
+     "nominais": 10845,
+     "legenda": 1174,
+     "brancos": 1196,
+     "nulos": 785,
+     "n_candidatos": 293
+    },
+    "Dom Joaquim": {
+     "aptos": 4273,
+     "comparecimento": 3045,
+     "validos": 2696,
+     "nominais": 2405,
+     "legenda": 291,
+     "brancos": 197,
+     "nulos": 152,
+     "n_candidatos": 153
+    },
+    "Serro": {
+     "aptos": 17103,
+     "comparecimento": 11396,
+     "validos": 9841,
+     "nominais": 8540,
+     "legenda": 1301,
+     "brancos": 864,
+     "nulos": 691,
+     "n_candidatos": 250
+    },
+    "Mariana": {
+     "aptos": 52424,
+     "comparecimento": 40170,
+     "validos": 32561,
+     "nominais": 29960,
+     "legenda": 2601,
+     "brancos": 4266,
+     "nulos": 3339,
+     "n_candidatos": 396
+    },
+    "Araponga": {
+     "aptos": 6500,
+     "comparecimento": 5353,
+     "validos": 4926,
+     "nominais": 4333,
+     "legenda": 593,
+     "brancos": 299,
+     "nulos": 128,
+     "n_candidatos": 105
+    },
+    "Ervália": {
+     "aptos": 16477,
+     "comparecimento": 13215,
+     "validos": 11173,
+     "nominais": 10045,
+     "legenda": 1128,
+     "brancos": 1513,
+     "nulos": 529,
+     "n_candidatos": 211
+    },
+    "Muriaé": {
+     "aptos": 78839,
+     "comparecimento": 62983,
+     "validos": 56528,
+     "nominais": 52934,
+     "legenda": 3594,
+     "brancos": 3816,
+     "nulos": 2632,
+     "n_candidatos": 352
+    }
+   },
+   "candidatos": [
+    {
+     "nome": "LENINHA",
+     "numero": 13456,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Parceiros",
+     "votos_estado": 87792,
+     "rank_estado": 23,
+     "mun": {
+      "Viçosa": {
+       "votos": 1070,
+       "rank": 8
+      },
+      "Teixeiras": {
+       "votos": 34,
+       "rank": 24
+      },
+      "Esmeraldas": {
+       "votos": 117,
+       "rank": 44
+      },
+      "São José da Varginha": {
+       "votos": 2,
+       "rank": 76
+      },
+      "Florestal": {
+       "votos": 7,
+       "rank": 70
+      },
+      "Pará de Minas": {
+       "votos": 48,
+       "rank": 78
+      },
+      "Papagaios": {
+       "votos": 7,
+       "rank": 58
+      },
+      "Caetanópolis": {
+       "votos": 10,
+       "rank": 36
+      },
+      "Paraopeba": {
+       "votos": 148,
+       "rank": 5
+      },
+      "Pequi": {
+       "votos": 3,
+       "rank": 61
+      },
+      "Fortuna de Minas": {
+       "votos": 2,
+       "rank": 65
+      },
+      "Maravilhas": {
+       "votos": 10,
+       "rank": 31
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 45,
+       "rank": 24
+      },
+      "Dom Joaquim": {
+       "votos": 4,
+       "rank": 34
+      },
+      "Serro": {
+       "votos": 29,
+       "rank": 34
+      },
+      "Mariana": {
+       "votos": 86,
+       "rank": 42
+      },
+      "Araponga": {
+       "votos": 52,
+       "rank": 10
+      },
+      "Ervália": {
+       "votos": 20,
+       "rank": 41
+      },
+      "Muriaé": {
+       "votos": 60,
+       "rank": 50
+      }
+     }
+    },
+    {
+     "nome": "IZA LOURENÇA",
+     "numero": 50099,
+     "partido": "PSOL",
+     "federacao": "PSOL/REDE",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 104524,
+     "rank_estado": 12,
+     "mun": {
+      "Viçosa": {
+       "votos": 457,
+       "rank": 16
+      },
+      "Teixeiras": {
+       "votos": 23,
+       "rank": 31
+      },
+      "Esmeraldas": {
+       "votos": 300,
+       "rank": 24
+      },
+      "São José da Varginha": {
+       "votos": 11,
+       "rank": 25
+      },
+      "Florestal": {
+       "votos": 78,
+       "rank": 16
+      },
+      "Pará de Minas": {
+       "votos": 267,
+       "rank": 23
+      },
+      "Papagaios": {
+       "votos": 23,
+       "rank": 28
+      },
+      "Caetanópolis": {
+       "votos": 43,
+       "rank": 9
+      },
+      "Paraopeba": {
+       "votos": 53,
+       "rank": 19
+      },
+      "Pequi": {
+       "votos": 5,
+       "rank": 44
+      },
+      "Fortuna de Minas": {
+       "votos": 10,
+       "rank": 26
+      },
+      "Maravilhas": {
+       "votos": 9,
+       "rank": 34
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 94,
+       "rank": 13
+      },
+      "Dom Joaquim": {
+       "votos": 8,
+       "rank": 19
+      },
+      "Serro": {
+       "votos": 31,
+       "rank": 31
+      },
+      "Mariana": {
+       "votos": 434,
+       "rank": 14
+      },
+      "Araponga": {
+       "votos": 1,
+       "rank": 59
+      },
+      "Ervália": {
+       "votos": 39,
+       "rank": 29
+      },
+      "Muriaé": {
+       "votos": 211,
+       "rank": 31
+      }
+     }
+    },
+    {
+     "nome": "BEATRIZ CERQUEIRA",
+     "numero": 13123,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 328402,
+     "rank_estado": 2,
+     "mun": {
+      "Viçosa": {
+       "votos": 3244,
+       "rank": 2
+      },
+      "Teixeiras": {
+       "votos": 272,
+       "rank": 7
+      },
+      "Esmeraldas": {
+       "votos": 1356,
+       "rank": 7
+      },
+      "São José da Varginha": {
+       "votos": 44,
+       "rank": 11
+      },
+      "Florestal": {
+       "votos": 250,
+       "rank": 5
+      },
+      "Pará de Minas": {
+       "votos": 1157,
+       "rank": 7
+      },
+      "Papagaios": {
+       "votos": 195,
+       "rank": 8
+      },
+      "Caetanópolis": {
+       "votos": 132,
+       "rank": 5
+      },
+      "Paraopeba": {
+       "votos": 332,
+       "rank": 3
+      },
+      "Pequi": {
+       "votos": 50,
+       "rank": 7
+      },
+      "Fortuna de Minas": {
+       "votos": 55,
+       "rank": 10
+      },
+      "Maravilhas": {
+       "votos": 74,
+       "rank": 13
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 387,
+       "rank": 4
+      },
+      "Dom Joaquim": {
+       "votos": 38,
+       "rank": 8
+      },
+      "Serro": {
+       "votos": 460,
+       "rank": 6
+      },
+      "Mariana": {
+       "votos": 1555,
+       "rank": 7
+      },
+      "Araponga": {
+       "votos": 102,
+       "rank": 7
+      },
+      "Ervália": {
+       "votos": 409,
+       "rank": 7
+      },
+      "Muriaé": {
+       "votos": 2845,
+       "rank": 4
+      }
+     }
+    },
+    {
+     "nome": "ADRIANA SOUZA",
+     "numero": 13000,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 85316,
+     "rank_estado": 24,
+     "mun": {
+      "Viçosa": {
+       "votos": 442,
+       "rank": 17
+      },
+      "Teixeiras": {
+       "votos": 32,
+       "rank": 26
+      },
+      "Esmeraldas": {
+       "votos": 814,
+       "rank": 9
+      },
+      "São José da Varginha": {
+       "votos": 11,
+       "rank": 25
+      },
+      "Florestal": {
+       "votos": 39,
+       "rank": 27
+      },
+      "Pará de Minas": {
+       "votos": 208,
+       "rank": 33
+      },
+      "Papagaios": {
+       "votos": 13,
+       "rank": 42
+      },
+      "Caetanópolis": {
+       "votos": 22,
+       "rank": 19
+      },
+      "Paraopeba": {
+       "votos": 64,
+       "rank": 14
+      },
+      "Pequi": {
+       "votos": 3,
+       "rank": 61
+      },
+      "Fortuna de Minas": {
+       "votos": 5,
+       "rank": 41
+      },
+      "Maravilhas": {
+       "votos": 12,
+       "rank": 26
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 63,
+       "rank": 21
+      },
+      "Dom Joaquim": {
+       "votos": 12,
+       "rank": 15
+      },
+      "Serro": {
+       "votos": 63,
+       "rank": 22
+      },
+      "Mariana": {
+       "votos": 300,
+       "rank": 20
+      },
+      "Araponga": {
+       "votos": 7,
+       "rank": 29
+      },
+      "Ervália": {
+       "votos": 48,
+       "rank": 21
+      },
+      "Muriaé": {
+       "votos": 163,
+       "rank": 35
+      }
+     }
+    },
+    {
+     "nome": "LELECO PIMENTEL",
+     "numero": 13579,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 59499,
+     "rank_estado": 61,
+     "mun": {
+      "Viçosa": {
+       "votos": 2321,
+       "rank": 5
+      },
+      "Teixeiras": {
+       "votos": 99,
+       "rank": 10
+      },
+      "Esmeraldas": {
+       "votos": 88,
+       "rank": 53
+      },
+      "São José da Varginha": {
+       "votos": 0,
+       "rank": 144
+      },
+      "Florestal": {
+       "votos": 1,
+       "rank": 157
+      },
+      "Pará de Minas": {
+       "votos": 24,
+       "rank": 112
+      },
+      "Papagaios": {
+       "votos": 18,
+       "rank": 33
+      },
+      "Caetanópolis": {
+       "votos": 14,
+       "rank": 31
+      },
+      "Paraopeba": {
+       "votos": 25,
+       "rank": 35
+      },
+      "Pequi": {
+       "votos": 1,
+       "rank": 97
+      },
+      "Fortuna de Minas": {
+       "votos": 44,
+       "rank": 13
+      },
+      "Maravilhas": {
+       "votos": 5,
+       "rank": 53
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 27,
+       "rank": 36
+      },
+      "Dom Joaquim": {
+       "votos": 0,
+       "rank": 154
+      },
+      "Serro": {
+       "votos": 41,
+       "rank": 27
+      },
+      "Mariana": {
+       "votos": 1738,
+       "rank": 5
+      },
+      "Araponga": {
+       "votos": 178,
+       "rank": 6
+      },
+      "Ervália": {
+       "votos": 149,
+       "rank": 12
+      },
+      "Muriaé": {
+       "votos": 122,
+       "rank": 40
+      }
+     }
+    }
+   ]
+  },
+  "Deputado Federal": {
+   "estado": {
+    "aptos": 16361188,
+    "comparecimento": 12627167,
+    "validos": 11380151,
+    "n_candidatos": 699
+   },
+   "municipios": {
+    "Viçosa": {
+     "aptos": 61609,
+     "comparecimento": 47857,
+     "validos": 42560,
+     "nominais": 41199,
+     "legenda": 1361,
+     "brancos": 3359,
+     "nulos": 1793,
+     "n_candidatos": 385
+    },
+    "Teixeiras": {
+     "aptos": 10098,
+     "comparecimento": 8123,
+     "validos": 7244,
+     "nominais": 7009,
+     "legenda": 235,
+     "brancos": 481,
+     "nulos": 370,
+     "n_candidatos": 166
+    },
+    "Esmeraldas": {
+     "aptos": 56992,
+     "comparecimento": 43358,
+     "validos": 38187,
+     "nominais": 37114,
+     "legenda": 1073,
+     "brancos": 3171,
+     "nulos": 1716,
+     "n_candidatos": 440
+    },
+    "São José da Varginha": {
+     "aptos": 3988,
+     "comparecimento": 3154,
+     "validos": 2862,
+     "nominais": 2793,
+     "legenda": 69,
+     "brancos": 190,
+     "nulos": 101,
+     "n_candidatos": 116
+    },
+    "Florestal": {
+     "aptos": 6984,
+     "comparecimento": 5450,
+     "validos": 5018,
+     "nominais": 4893,
+     "legenda": 125,
+     "brancos": 249,
+     "nulos": 170,
+     "n_candidatos": 182
+    },
+    "Pará de Minas": {
+     "aptos": 67631,
+     "comparecimento": 53206,
+     "validos": 47110,
+     "nominais": 45966,
+     "legenda": 1144,
+     "brancos": 3242,
+     "nulos": 2737,
+     "n_candidatos": 397
+    },
+    "Papagaios": {
+     "aptos": 11722,
+     "comparecimento": 9690,
+     "validos": 8953,
+     "nominais": 8811,
+     "legenda": 142,
+     "brancos": 419,
+     "nulos": 295,
+     "n_candidatos": 171
+    },
+    "Caetanópolis": {
+     "aptos": 8761,
+     "comparecimento": 7177,
+     "validos": 6338,
+     "nominais": 6177,
+     "legenda": 161,
+     "brancos": 385,
+     "nulos": 445,
+     "n_candidatos": 183
+    },
+    "Paraopeba": {
+     "aptos": 19694,
+     "comparecimento": 16076,
+     "validos": 14170,
+     "nominais": 13855,
+     "legenda": 315,
+     "brancos": 988,
+     "nulos": 897,
+     "n_candidatos": 254
+    },
+    "Pequi": {
+     "aptos": 3981,
+     "comparecimento": 3348,
+     "validos": 3170,
+     "nominais": 3122,
+     "legenda": 48,
+     "brancos": 97,
+     "nulos": 70,
+     "n_candidatos": 117
+    },
+    "Fortuna de Minas": {
+     "aptos": 3012,
+     "comparecimento": 2482,
+     "validos": 2304,
+     "nominais": 2252,
+     "legenda": 52,
+     "brancos": 119,
+     "nulos": 58,
+     "n_candidatos": 117
+    },
+    "Maravilhas": {
+     "aptos": 6311,
+     "comparecimento": 5196,
+     "validos": 4811,
+     "nominais": 4730,
+     "legenda": 81,
+     "brancos": 220,
+     "nulos": 165,
+     "n_candidatos": 152
+    },
+    "Conceição do Mato Dentro": {
+     "aptos": 19793,
+     "comparecimento": 14000,
+     "validos": 12238,
+     "nominais": 11843,
+     "legenda": 395,
+     "brancos": 992,
+     "nulos": 730,
+     "n_candidatos": 261
+    },
+    "Dom Joaquim": {
+     "aptos": 4273,
+     "comparecimento": 3045,
+     "validos": 2732,
+     "nominais": 2633,
+     "legenda": 99,
+     "brancos": 162,
+     "nulos": 147,
+     "n_candidatos": 122
+    },
+    "Serro": {
+     "aptos": 17103,
+     "comparecimento": 11396,
+     "validos": 9839,
+     "nominais": 9360,
+     "legenda": 479,
+     "brancos": 821,
+     "nulos": 680,
+     "n_candidatos": 251
+    },
+    "Mariana": {
+     "aptos": 52424,
+     "comparecimento": 40170,
+     "validos": 33602,
+     "nominais": 32413,
+     "legenda": 1189,
+     "brancos": 3431,
+     "nulos": 3034,
+     "n_candidatos": 378
+    },
+    "Araponga": {
+     "aptos": 6500,
+     "comparecimento": 5353,
+     "validos": 4988,
+     "nominais": 4792,
+     "legenda": 196,
+     "brancos": 233,
+     "nulos": 129,
+     "n_candidatos": 114
+    },
+    "Ervália": {
+     "aptos": 16477,
+     "comparecimento": 13215,
+     "validos": 11121,
+     "nominais": 10741,
+     "legenda": 380,
+     "brancos": 1503,
+     "nulos": 558,
+     "n_candidatos": 186
+    },
+    "Muriaé": {
+     "aptos": 78839,
+     "comparecimento": 62983,
+     "validos": 56640,
+     "nominais": 55270,
+     "legenda": 1370,
+     "brancos": 3286,
+     "nulos": 2818,
+     "n_candidatos": 337
+    }
+   },
+   "candidatos": [
+    {
+     "nome": "ROGÉRIO CORREIA",
+     "numero": 1313,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Parceiros",
+     "votos_estado": 185912,
+     "rank_estado": 5,
+     "mun": {
+      "Viçosa": {
+       "votos": 780,
+       "rank": 10
+      },
+      "Teixeiras": {
+       "votos": 119,
+       "rank": 11
+      },
+      "Esmeraldas": {
+       "votos": 758,
+       "rank": 8
+      },
+      "São José da Varginha": {
+       "votos": 27,
+       "rank": 13
+      },
+      "Florestal": {
+       "votos": 72,
+       "rank": 10
+      },
+      "Pará de Minas": {
+       "votos": 538,
+       "rank": 12
+      },
+      "Papagaios": {
+       "votos": 46,
+       "rank": 18
+      },
+      "Caetanópolis": {
+       "votos": 77,
+       "rank": 10
+      },
+      "Paraopeba": {
+       "votos": 171,
+       "rank": 10
+      },
+      "Pequi": {
+       "votos": 23,
+       "rank": 13
+      },
+      "Fortuna de Minas": {
+       "votos": 31,
+       "rank": 15
+      },
+      "Maravilhas": {
+       "votos": 14,
+       "rank": 23
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 140,
+       "rank": 11
+      },
+      "Dom Joaquim": {
+       "votos": 41,
+       "rank": 10
+      },
+      "Serro": {
+       "votos": 207,
+       "rank": 14
+      },
+      "Mariana": {
+       "votos": 754,
+       "rank": 6
+      },
+      "Araponga": {
+       "votos": 42,
+       "rank": 10
+      },
+      "Ervália": {
+       "votos": 118,
+       "rank": 10
+      },
+      "Muriaé": {
+       "votos": 1434,
+       "rank": 5
+      }
+     }
+    },
+    {
+     "nome": "PADRE JOÃO",
+     "numero": 1315,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR MÉDIA",
+     "grupo": "Parceiros",
+     "votos_estado": 86923,
+     "rank_estado": 30,
+     "mun": {
+      "Viçosa": {
+       "votos": 3088,
+       "rank": 5
+      },
+      "Teixeiras": {
+       "votos": 141,
+       "rank": 10
+      },
+      "Esmeraldas": {
+       "votos": 214,
+       "rank": 22
+      },
+      "São José da Varginha": {
+       "votos": 2,
+       "rank": 53
+      },
+      "Florestal": {
+       "votos": 4,
+       "rank": 62
+      },
+      "Pará de Minas": {
+       "votos": 32,
+       "rank": 66
+      },
+      "Papagaios": {
+       "votos": 5,
+       "rank": 58
+      },
+      "Caetanópolis": {
+       "votos": 2,
+       "rank": 91
+      },
+      "Paraopeba": {
+       "votos": 8,
+       "rank": 68
+      },
+      "Pequi": {
+       "votos": 3,
+       "rank": 45
+      },
+      "Fortuna de Minas": {
+       "votos": 3,
+       "rank": 42
+      },
+      "Maravilhas": {
+       "votos": 2,
+       "rank": 71
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 128,
+       "rank": 12
+      },
+      "Dom Joaquim": {
+       "votos": 4,
+       "rank": 39
+      },
+      "Serro": {
+       "votos": 62,
+       "rank": 26
+      },
+      "Mariana": {
+       "votos": 1546,
+       "rank": 4
+      },
+      "Araponga": {
+       "votos": 275,
+       "rank": 5
+      },
+      "Ervália": {
+       "votos": 381,
+       "rank": 7
+      },
+      "Muriaé": {
+       "votos": 163,
+       "rank": 33
+      }
+     }
+    },
+    {
+     "nome": "BELLA GONÇALVES",
+     "numero": 1390,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR MÉDIA",
+     "grupo": "Parceiros",
+     "votos_estado": 98750,
+     "rank_estado": 23,
+     "mun": {
+      "Viçosa": {
+       "votos": 330,
+       "rank": 17
+      },
+      "Teixeiras": {
+       "votos": 20,
+       "rank": 27
+      },
+      "Esmeraldas": {
+       "votos": 399,
+       "rank": 14
+      },
+      "São José da Varginha": {
+       "votos": 17,
+       "rank": 18
+      },
+      "Florestal": {
+       "votos": 85,
+       "rank": 9
+      },
+      "Pará de Minas": {
+       "votos": 228,
+       "rank": 20
+      },
+      "Papagaios": {
+       "votos": 34,
+       "rank": 22
+      },
+      "Caetanópolis": {
+       "votos": 132,
+       "rank": 8
+      },
+      "Paraopeba": {
+       "votos": 359,
+       "rank": 5
+      },
+      "Pequi": {
+       "votos": 22,
+       "rank": 16
+      },
+      "Fortuna de Minas": {
+       "votos": 127,
+       "rank": 5
+      },
+      "Maravilhas": {
+       "votos": 5,
+       "rank": 42
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 258,
+       "rank": 9
+      },
+      "Dom Joaquim": {
+       "votos": 40,
+       "rank": 11
+      },
+      "Serro": {
+       "votos": 877,
+       "rank": 3
+      },
+      "Mariana": {
+       "votos": 296,
+       "rank": 11
+      },
+      "Araponga": {
+       "votos": 39,
+       "rank": 11
+      },
+      "Ervália": {
+       "votos": 26,
+       "rank": 27
+      },
+      "Muriaé": {
+       "votos": 187,
+       "rank": 26
+      }
+     }
+    },
+    {
+     "nome": "LOHANNA",
+     "numero": 4350,
+     "partido": "PV",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 108182,
+     "rank_estado": 18,
+     "mun": {
+      "Viçosa": {
+       "votos": 278,
+       "rank": 20
+      },
+      "Teixeiras": {
+       "votos": 50,
+       "rank": 19
+      },
+      "Esmeraldas": {
+       "votos": 170,
+       "rank": 26
+      },
+      "São José da Varginha": {
+       "votos": 21,
+       "rank": 15
+      },
+      "Florestal": {
+       "votos": 215,
+       "rank": 5
+      },
+      "Pará de Minas": {
+       "votos": 1121,
+       "rank": 5
+      },
+      "Papagaios": {
+       "votos": 269,
+       "rank": 6
+      },
+      "Caetanópolis": {
+       "votos": 24,
+       "rank": 22
+      },
+      "Paraopeba": {
+       "votos": 67,
+       "rank": 18
+      },
+      "Pequi": {
+       "votos": 136,
+       "rank": 5
+      },
+      "Fortuna de Minas": {
+       "votos": 7,
+       "rank": 29
+      },
+      "Maravilhas": {
+       "votos": 109,
+       "rank": 10
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 24,
+       "rank": 41
+      },
+      "Dom Joaquim": {
+       "votos": 15,
+       "rank": 22
+      },
+      "Serro": {
+       "votos": 33,
+       "rank": 32
+      },
+      "Mariana": {
+       "votos": 642,
+       "rank": 7
+      },
+      "Araponga": {
+       "votos": 10,
+       "rank": 19
+      },
+      "Ervália": {
+       "votos": 57,
+       "rank": 19
+      },
+      "Muriaé": {
+       "votos": 177,
+       "rank": 27
+      }
+     }
+    },
+    {
+     "nome": "ANA PIMENTEL",
+     "numero": 1314,
+     "partido": "PT",
+     "federacao": "PT/PC do B/PV",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 144496,
+     "rank_estado": 8,
+     "mun": {
+      "Viçosa": {
+       "votos": 1573,
+       "rank": 7
+      },
+      "Teixeiras": {
+       "votos": 50,
+       "rank": 19
+      },
+      "Esmeraldas": {
+       "votos": 83,
+       "rank": 46
+      },
+      "São José da Varginha": {
+       "votos": 11,
+       "rank": 22
+      },
+      "Florestal": {
+       "votos": 7,
+       "rank": 42
+      },
+      "Pará de Minas": {
+       "votos": 65,
+       "rank": 49
+      },
+      "Papagaios": {
+       "votos": 10,
+       "rank": 43
+      },
+      "Caetanópolis": {
+       "votos": 9,
+       "rank": 38
+      },
+      "Paraopeba": {
+       "votos": 75,
+       "rank": 17
+      },
+      "Pequi": {
+       "votos": 8,
+       "rank": 25
+      },
+      "Fortuna de Minas": {
+       "votos": 11,
+       "rank": 21
+      },
+      "Maravilhas": {
+       "votos": 5,
+       "rank": 42
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 34,
+       "rank": 28
+      },
+      "Dom Joaquim": {
+       "votos": 9,
+       "rank": 27
+      },
+      "Serro": {
+       "votos": 11,
+       "rank": 61
+      },
+      "Mariana": {
+       "votos": 63,
+       "rank": 35
+      },
+      "Araponga": {
+       "votos": 20,
+       "rank": 13
+      },
+      "Ervália": {
+       "votos": 110,
+       "rank": 11
+      },
+      "Muriaé": {
+       "votos": 931,
+       "rank": 7
+      }
+     }
+    },
+    {
+     "nome": "DUDA SALABERT",
+     "numero": 5050,
+     "partido": "PSOL",
+     "federacao": "PSOL/REDE",
+     "situacao": "ELEITO POR QP",
+     "grupo": "Potenciais",
+     "votos_estado": 229535,
+     "rank_estado": 3,
+     "mun": {
+      "Viçosa": {
+       "votos": 1452,
+       "rank": 8
+      },
+      "Teixeiras": {
+       "votos": 72,
+       "rank": 14
+      },
+      "Esmeraldas": {
+       "votos": 537,
+       "rank": 11
+      },
+      "São José da Varginha": {
+       "votos": 22,
+       "rank": 14
+      },
+      "Florestal": {
+       "votos": 124,
+       "rank": 8
+      },
+      "Pará de Minas": {
+       "votos": 756,
+       "rank": 9
+      },
+      "Papagaios": {
+       "votos": 53,
+       "rank": 14
+      },
+      "Caetanópolis": {
+       "votos": 165,
+       "rank": 7
+      },
+      "Paraopeba": {
+       "votos": 216,
+       "rank": 7
+      },
+      "Pequi": {
+       "votos": 21,
+       "rank": 17
+      },
+      "Fortuna de Minas": {
+       "votos": 13,
+       "rank": 18
+      },
+      "Maravilhas": {
+       "votos": 20,
+       "rank": 21
+      },
+      "Conceição do Mato Dentro": {
+       "votos": 218,
+       "rank": 10
+      },
+      "Dom Joaquim": {
+       "votos": 23,
+       "rank": 14
+      },
+      "Serro": {
+       "votos": 219,
+       "rank": 12
+      },
+      "Mariana": {
+       "votos": 1186,
+       "rank": 5
+      },
+      "Araponga": {
+       "votos": 11,
+       "rank": 17
+      },
+      "Ervália": {
+       "votos": 157,
+       "rank": 9
+      },
+      "Muriaé": {
+       "votos": 633,
+       "rank": 9
+      }
+     }
+    }
+   ]
+  }
+ }
+}
