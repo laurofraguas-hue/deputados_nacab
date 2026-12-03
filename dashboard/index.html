@@ -39,6 +39,8 @@
 .vd-mx tr.tot th,.vd-mx tr.tot td{border-top:2px solid var(--color-fg);font-weight:var(--cds-font-weight-medium)}
 .vd-mx tr.mg th,.vd-mx tr.mg td{background:var(--color-panel)}
 .vd-mx tr:hover td.c{outline:1px solid var(--color-border-line);outline-offset:-1px}
+.vd-mx th.tg,.vd-mx td.tg{background:var(--vd-p-soft);border-left:2px solid var(--vd-p-ink);border-right:2px solid var(--vd-p-ink)}
+.vd-mx thead th.tg{color:var(--vd-p-ink)}
 .vd-mx th.hp{box-shadow:inset 0 3px 0 var(--vd-p-ink)}
 .vd-mx th.hq{box-shadow:inset 0 3px 0 var(--vd-q-ink)}
 .vd-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.45;max-width:260px;z-index:5}
@@ -82,7 +84,7 @@
     </header>
     <div class="vd-cards" data-draw="cards-est" data-source="votacao soma19 pct"></div>
     <div class="vd-leg"><span>Cor da célula: % dos votos válidos no município</span><span>0% <i class="vd-ramp"></i> maior valor da seção</span><span>#n = posição do candidato entre todos que tiveram votos no município</span></div>
-    <div class="vd-mxwrap" id="matriz-estaduais" data-draw="mx-est" data-source="votacao pct soma19"></div>
+    <div class="vd-mxwrap" id="matriz-estaduais" data-draw="mx-est" data-source="votacao pct soma19 parceiros"></div>
   </section>
 
   <section class="vd-sec" id="federais">
@@ -92,7 +94,7 @@
     </header>
     <div class="vd-cards" data-draw="cards-fed" data-source="votacao soma19 pct"></div>
     <div class="vd-leg"><span>Cor da célula: % dos votos válidos no município</span><span>0% <i class="vd-ramp"></i> maior valor da seção</span><span>#n = posição do candidato entre todos que tiveram votos no município</span></div>
-    <div class="vd-mxwrap" id="matriz-federais" data-draw="mx-fed" data-source="votacao pct soma19"></div>
+    <div class="vd-mxwrap" id="matriz-federais" data-draw="mx-fed" data-source="votacao pct soma19 parceiros"></div>
   </section>
 
   <details id="notas">
@@ -100,6 +102,7 @@
     <ul class="vd-note">
       <li>Fontes oficiais: TSE, arquivos <i>votacao_candidato_munzona_2026</i> (votos por candidato, município e zona) e <i>detalhe_votacao_munzona_2026</i> (aptos, comparecimento e votos válidos por cargo), recorte MG. A soma dos votos nominais conferiu exatamente com o total oficial de cada cargo.</li>
       <li>"% dos válidos": votos nominais do candidato ÷ votos válidos do cargo (nominais + legenda) no município ou no estado.</li>
+      <li>"Total parceiros": soma dos votos dos deputados parceiros (Grupo 1) do cargo em cada município, com o % que essa soma representa dos votos válidos do cargo. Entre os estaduais, o grupo tem só a Leninha. A coluna some quando o filtro está em "Potenciais".</li>
       <li>"% da votação do candidato": quanto do total do candidato em MG veio daquele município. A linha "19 municípios" soma os municípios listados.</li>
       <li>"Ervália Muriaé" foi lida como dois municípios: Ervália e Muriaé.</li>
       <li>Situação: "Eleito por QP" (quociente partidário) ou "Eleito por média" (sobras), conforme totalização do TSE.</li>
@@ -143,6 +146,33 @@
         pct_validos: Math.round(10000 * a.votos / a.validos) / 100,
         pct_do_candidato: Math.round(10000 * a.votos / a.total_mg) / 100
       }));
+    }
+  });
+
+  dash.calc('parceiros', {
+    title: 'Total dos deputados parceiros (Grupo 1)',
+    description: 'Soma dos votos dos deputados parceiros por cargo e município, nos 19 municípios e em MG, e % dos votos válidos do cargo.',
+    inputs: ['votacao'],
+    fn: (votacao) => {
+      const acc = {};
+      const add = (cargo, municipio, votos, validos) => {
+        const a = acc[cargo + '|' + municipio] ??= {cargo, municipio, votos: 0, validos: 0};
+        a.votos += votos; a.validos = validos;
+      };
+      const val19 = {};
+      votacao.forEach(r => {
+        if (r.grupo !== 'Parceiros') return;
+        add(r.cargo, r.municipio, +r.votos, +r.validos_cargo);
+        if (r.municipio !== 'Minas Gerais') add(r.cargo, '19 municípios', +r.votos, 0);
+      });
+      votacao.forEach(r => {
+        if (r.municipio === 'Minas Gerais') return;
+        (val19[r.cargo] ??= {})[r.municipio] = +r.validos_cargo;
+      });
+      return Object.values(acc).map(a => {
+        const validos = a.municipio === '19 municípios' ? Object.values(val19[a.cargo]).reduce((s, v) => s + v, 0) : a.validos;
+        return {cargo: a.cargo, municipio: a.municipio, votos: a.votos, validos, pct_validos: Math.round(10000 * a.votos / validos) / 100};
+      });
     }
   });
 
@@ -212,8 +242,19 @@
   function drawMatrix(box, cargo) {
     box.replaceChildren();
     if (failed('votacao')) { box.textContent = 'Não foi possível carregar os dados.'; return; }
-    if (!ready('votacao','pct','soma19')) { box.textContent = '—'; return; }
+    if (!ready('votacao','pct','soma19','parceiros')) { box.textContent = '—'; return; }
     const all = dash.data('votacao').data.filter(r => r.cargo === cargo);
+    const showG = VD.grupo !== 'Potenciais';
+    const g1 = Object.fromEntries(dash.data('parceiros').data.filter(r => r.cargo === cargo).map(r => [r.municipio, r]));
+    const nG = new Set(all.filter(r => r.grupo === 'Parceiros').map(r => r.candidato)).size;
+    const gcell = (mun) => {
+      const g = g1[mun], td = el('td','c tg');
+      if (!g) { td.textContent = '—'; return td; }
+      const mk = (e, f) => { e.setAttribute('data-source','parceiros'); e.setAttribute('data-field', f); e.setAttribute('data-where', `cargo=${enc(cargo)}&municipio=${enc(mun)}`); return e; };
+      if (metric === 'pct') td.append(mk(el('b',null,pf(g.pct_validos)),'pct_validos'), mk(el('span','s',nf.format(g.votos) + ' votos'),'votos'));
+      else td.append(mk(el('b',null,nf.format(g.votos)),'votos'), mk(el('span','s',pf(g.pct_validos)),'pct_validos'));
+      return td;
+    };
     const cs = cands(cargo);
     const by = {}; all.forEach(r => by[r.candidato + '|' + r.municipio] = r);
     const pc = {}; dash.data('pct').data.forEach(r => pc[r.candidato + '|' + r.municipio] = r);
@@ -222,6 +263,7 @@
     const t = el('table','vd-mx'); t.setAttribute('aria-label', `Votação por município, ${cargo}`);
     const hr = el('tr'); hr.append(el('th','mun','Município'), Object.assign(el('th',null,'Válidos'), {}));
     hr.lastChild.append(el('small',null,'do cargo'));
+    if (showG) { const th = el('th','tg','Total parceiros'); th.append(el('small',null, nG === 1 ? '1 deputado' : `${nG} deputados`)); hr.append(th); }
     cs.forEach(r => { const th = el('th', r.grupo === 'Parceiros' ? 'hp' : 'hq', r.candidato); th.append(el('small',null,`${r.partido} ${r.numero}`)); hr.append(th); });
     const thead = el('thead'); thead.append(hr); t.append(thead);
     const tb = el('tbody');
@@ -243,11 +285,13 @@
       const tr = el('tr'); tr.append(el('th','mun',m));
       const v0 = all.find(r => r.municipio === m);
       tr.append(el('td','v', nf.format(+v0.validos_cargo)));
+      if (showG) tr.append(gcell(m));
       cs.forEach(r => tr.append(cell(r.candidato, m)));
       tb.append(tr);
     });
     const tr19 = el('tr','tot'); tr19.append(el('th','mun','19 municípios'));
     tr19.append(el('td','v', nf.format(s19[all[0].candidato].validos)));
+    if (showG) tr19.append(gcell('19 municípios'));
     cs.forEach(r => { const s = s19[r.candidato]; const td = el('td','c');
       if (metric === 'share') { td.append(mark(el('b',null,pf(s.pct_do_candidato)),'soma19','pct_do_candidato',r.candidato), mark(el('span','s',nf.format(s.votos)+' votos'),'soma19','votos',r.candidato)); }
       else if (metric === 'pct') { td.append(mark(el('b',null,pf(s.pct_validos)),'soma19','pct_validos',r.candidato), mark(el('span','s',nf.format(s.votos)+' votos'),'soma19','votos',r.candidato)); }
@@ -257,6 +301,7 @@
     const trMG = el('tr','mg'); trMG.append(el('th','mun','Minas Gerais'));
     const mg0 = all.find(r => r.municipio === 'Minas Gerais');
     trMG.append(el('td','v', nf.format(+mg0.validos_cargo)));
+    if (showG) trMG.append(gcell('Minas Gerais'));
     cs.forEach(r => trMG.append(cell(r.candidato, 'Minas Gerais')));
     tb.append(trMG);
     t.append(tb); box.append(t);
