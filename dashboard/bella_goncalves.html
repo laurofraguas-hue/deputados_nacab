@@ -1,0 +1,219 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.bg{display:grid;gap:var(--cds-gap-lg);--bg-ink:#b4232a;--bg-soft:color-mix(in srgb,#b4232a 14%,transparent)}
+.bg-head h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 8px}
+.bg-head p{margin:0;max-width:72ch}
+.bg-sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-top:6px!important}
+.bg-grid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:var(--cds-gap-lg);align-items:start}
+@media (max-width:760px){.bg-grid{grid-template-columns:minmax(0,1fr)}}
+.bg-panel{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md)}
+.bg-pick h2,.bg-main h2{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 8px}
+.bg-btns{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.bg-btns button{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 12px;min-height:32px;border:1px solid var(--color-border-line);border-radius:999px;background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.bg-btns button:hover{border-color:var(--color-fg-muted)}
+.bg-list{display:grid;gap:0;min-height:200px}
+.bg-list label{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 4px;border-bottom:1px solid var(--color-border-line);cursor:pointer;font-size:14px}
+.bg-list label:last-child{border-bottom:0}
+.bg-list input{width:18px;height:18px;accent-color:var(--bg-ink);margin:0}
+.bg-list .v{font-variant-numeric:tabular-nums;color:var(--color-fg-muted);font-size:13px}
+.bg-main{display:grid;gap:var(--cds-gap-lg)}
+.bg-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.bg-kpi{border-top:3px solid var(--bg-ink);padding-top:8px}
+.bg-kpi.ref{border-top-color:var(--color-border-line)}
+.bg-kpi .l{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bg-kpi .n{font-family:var(--font-anthropic-serif);font-size:clamp(26px,3.2vw,34px);line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bg-kpi .d{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bg-bars{position:relative;min-height:260px}
+.bg-tools{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;margin-bottom:6px}
+.bg-tools label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);display:flex;gap:6px;align-items:center}
+.bg-row{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 64px 64px 56px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--color-border-line);font-size:14px;font-variant-numeric:tabular-nums}
+.bg-row.h{font-size:12px;color:var(--color-fg-muted);border-bottom:1px solid var(--color-fg-muted)}
+.bg-row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bg-row .r{text-align:right;white-space:nowrap}
+.bg-track{height:16px;background:color-mix(in srgb,var(--color-fg) 5%,transparent);border-radius:3px;overflow:hidden}
+.bg-fill{height:100%;background:var(--bg-ink);border-radius:3px}
+@media (max-width:560px){.bg-row{grid-template-columns:minmax(0,1fr) 58px 54px 40px}.bg-row .tk{grid-column:1/-1;order:5}.bg-row.h .tk{display:none}}
+.bg-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.45;z-index:5;max-width:250px}
+.bg-tip strong{display:block}
+.bg-empty{color:var(--color-fg-muted);padding:24px 0}
+.bg-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bg details{border-top:1px solid var(--color-border-line);padding-top:12px}
+.bg details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+</style>
+
+<div class="bg" lang="pt-BR">
+  <div class="bg-head" id="topo">
+    <h1>Bella Gonçalves: votação em 2026</h1>
+    <p data-draw="finding">—</p>
+    <p class="bg-sub">Deputada federal, PT 1390, eleita por média. Eleições Gerais de 4 de outubro de 2026. Fonte: TSE, Portal de Dados Abertos (arquivos de 28/11/2026).</p>
+  </div>
+
+  <div class="bg-grid">
+    <aside class="bg-panel bg-pick" id="selecao-municipios">
+      <h2>Municípios</h2>
+      <div class="bg-btns">
+        <button type="button" id="marcar-todos">Marcar todos</button>
+        <button type="button" id="limpar">Limpar</button>
+      </div>
+      <div class="bg-list" data-draw="lista" data-source="bella" role="group" aria-label="Municípios selecionados"></div>
+    </aside>
+
+    <div class="bg-main">
+      <section id="resumo">
+        <h2>Municípios selecionados</h2>
+        <div class="bg-kpis">
+          <div class="bg-kpi"><div class="l">Votos</div><div class="n" data-draw="k-votos" data-source="selecao" data-field="votos" data-row="0">—</div><div class="d">em <span data-draw="k-n" data-source="selecao" data-field="municipios" data-row="0">—</span> municípios</div></div>
+          <div class="bg-kpi"><div class="l">% dos votos válidos</div><div class="n" data-draw="k-pct" data-source="selecao" data-field="pct_validos" data-row="0">—</div><div class="d">para deputado federal na seleção</div></div>
+          <div class="bg-kpi"><div class="l">Peso na votação dela</div><div class="n" data-draw="k-peso" data-source="selecao" data-field="pct_do_total" data-row="0">—</div><div class="d">do total em Minas Gerais</div></div>
+          <div class="bg-kpi ref"><div class="l">Minas Gerais</div><div class="n" data-draw="k-mg" data-source="bella" data-field="votos" data-where="municipio=Minas Gerais">—</div><div class="d"><span data-draw="k-mgpos" data-source="bella" data-field="posicao" data-where="municipio=Minas Gerais">—</span>ª mais votada de <span data-draw="k-mgn" data-source="bella" data-field="candidatos_com_voto" data-where="municipio=Minas Gerais">—</span></div></div>
+        </div>
+      </section>
+
+      <section id="por-municipio">
+        <div class="bg-tools">
+          <h2 style="margin:0">Votos por município</h2>
+          <label for="ordem">Ordenar
+            <select class="dash-select" id="ordem" aria-label="Ordenar">
+              <option value="votos">por votos</option>
+              <option value="pct">por % dos válidos</option>
+              <option value="lista">na ordem da lista</option>
+            </select>
+          </label>
+        </div>
+        <div class="bg-bars" data-draw="barras" data-source="bella"></div>
+        <p class="bg-note">Barras proporcionais aos votos. "Posição" é o lugar de Bella entre todos os candidatos a deputado federal com votos no município.</p>
+      </section>
+    </div>
+  </div>
+
+  <details id="notas">
+    <summary>Notas de método</summary>
+    <ul class="bg-note">
+      <li>Votos: votos nominais válidos de Bella Gonçalves (arquivo <i>votacao_candidato_munzona_2026</i> do TSE).</li>
+      <li>% dos votos válidos: votos dela ÷ votos válidos para deputado federal (nominais + legenda), do arquivo <i>detalhe_votacao_munzona_2026</i>. Na seleção, soma dos votos dela ÷ soma dos válidos dos municípios marcados.</li>
+      <li>Peso na votação dela: votos na seleção ÷ 98.750 votos que ela teve em Minas Gerais.</li>
+      <li>"Ervália Muriaé" foi lida como dois municípios: Ervália e Muriaé.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+{
+  dash.calc('selecao', {
+    title: 'Soma dos municípios selecionados',
+    description: 'Votos de Bella Gonçalves somados nos municípios marcados, % dos votos válidos do cargo nesse conjunto e % da votação dela em MG.',
+    inputs: ['bella'],
+    fn: (bella) => {
+      const sel = dash.params().municipios ?? [];
+      const rows = bella.filter(r => r.municipio !== 'Minas Gerais' && sel.includes(r.municipio));
+      const mg = bella.find(r => r.municipio === 'Minas Gerais');
+      const votos = rows.reduce((s, r) => s + Number(r.votos), 0);
+      const validos = rows.reduce((s, r) => s + Number(r.validos_cargo), 0);
+      return [{
+        municipios: rows.length, votos, validos,
+        pct_validos: validos ? Math.round(10000 * votos / validos) / 100 : null,
+        pct_do_total: mg ? Math.round(10000 * votos / Number(mg.votos)) / 100 : null
+      }];
+    }
+  });
+
+  const nf = new Intl.NumberFormat('pt-BR');
+  const pf = v => v == null ? '—' : (+v).toLocaleString('pt-BR', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + '%';
+  const enc = s => String(s).replace(/%/g,'%25').replace(/&/g,'%26').replace(/=/g,'%3D');
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const mk = (e, field, mun) => { e.setAttribute('data-source','bella'); e.setAttribute('data-field', field); e.setAttribute('data-where', 'municipio=' + enc(mun)); return e; };
+  const muns = () => { const b = dash.data('bella'); return b.status === 'ok' ? b.data.filter(r => r.municipio !== 'Minas Gerais') : []; };
+  const allNames = () => muns().map(r => r.municipio);
+  const selected = () => dash.params().municipios ?? [];
+  const mgRow = () => dash.data('bella').data.find(r => r.municipio === 'Minas Gerais');
+  let ordem = 'votos';
+
+  document.querySelectorAll('#marcar-todos').forEach(b => b.addEventListener('click', () => dash.setParams({municipios: allNames()})));
+  document.querySelectorAll('#limpar').forEach(b => b.addEventListener('click', () => dash.setParams({municipios: []})));
+  document.querySelectorAll('#ordem').forEach(s => s.addEventListener('change', () => { ordem = s.value; dash.draw('barras'); }));
+
+  dash.draw('finding', (p) => {
+    const b = dash.data('bella');
+    if (b.status !== 'ok') { p.textContent = '—'; return; }
+    const ms = muns(), mg = mgRow();
+    const best = [...ms].sort((a, b) => b.votos / b.validos_cargo - a.votos / a.validos_cargo)[0];
+    const top = [...ms].sort((a, b) => b.votos - a.votos)[0];
+    const sum = ms.reduce((s, r) => s + Number(r.votos), 0);
+    p.replaceChildren(
+      document.createTextNode('Bella teve '), mk(el('b', null, nf.format(+mg.votos)), 'votos', 'Minas Gerais'),
+      document.createTextNode(` votos em Minas Gerais, ${nf.format(sum)} deles nos 19 municípios da lista. Seu melhor desempenho foi em ${best.municipio}, ${pf(Math.round(10000 * best.votos / best.validos_cargo) / 100)} dos válidos e ${best.posicao}ª posição; ${top.municipio === best.municipio ? 'também foi onde teve mais votos' : `onde teve mais votos foi ${top.municipio} (${nf.format(+top.votos)})`}.`)
+    );
+  });
+
+  dash.draw('lista', (box) => {
+    box.replaceChildren();
+    const b = dash.data('bella');
+    if (b.status === 'error') { box.textContent = 'Não foi possível carregar os municípios.'; return; }
+    if (b.status !== 'ok') { box.textContent = '—'; return; }
+    const sel = new Set(selected());
+    muns().forEach(r => {
+      const lab = el('label');
+      const cb = el('input'); cb.type = 'checkbox'; cb.value = r.municipio; cb.checked = sel.has(r.municipio); cb.id = 'mun-' + r.ordem;
+      cb.addEventListener('change', () => {
+        const now = [...box.querySelectorAll('input[type=checkbox]')].filter(x => x.checked).map(x => x.value);
+        dash.setParams({municipios: now});
+      });
+      lab.append(cb, el('span', null, r.municipio), mk(el('span', 'v', nf.format(+r.votos)), 'votos', r.municipio));
+      box.append(lab);
+    });
+  });
+
+  const kpi = (name, fn) => dash.draw(name, (e) => {
+    const s = dash.data('selecao');
+    if (s.status !== 'ok' || !s.data || !s.data[0]) { e.textContent = '—'; return; }
+    e.textContent = fn(s.data[0]);
+  });
+  kpi('k-votos', r => nf.format(r.votos));
+  kpi('k-n', r => String(r.municipios));
+  kpi('k-pct', r => pf(r.pct_validos));
+  kpi('k-peso', r => pf(r.pct_do_total));
+  const mgk = (name, f) => dash.draw(name, (e) => {
+    if (dash.data('bella').status !== 'ok') { e.textContent = '—'; return; }
+    e.textContent = nf.format(+mgRow()[f]);
+  });
+  mgk('k-mg', 'votos'); mgk('k-mgpos', 'posicao'); mgk('k-mgn', 'candidatos_com_voto');
+
+  dash.draw('barras', (box) => {
+    box.replaceChildren();
+    const b = dash.data('bella');
+    if (b.status === 'error') { box.textContent = 'Não foi possível carregar os dados.'; return; }
+    if (b.status !== 'ok') { box.textContent = '—'; return; }
+    const sel = new Set(selected());
+    const rows = muns().filter(r => sel.has(r.municipio)).map(r => ({...r, pct: Math.round(10000 * r.votos / r.validos_cargo) / 100}));
+    if (!rows.length) { box.append(el('p', 'bg-empty', 'Nenhum município selecionado. Marque um ou mais municípios na lista.')); return; }
+    if (ordem === 'votos') rows.sort((a, b) => b.votos - a.votos);
+    else if (ordem === 'pct') rows.sort((a, b) => b.pct - a.pct);
+    else rows.sort((a, b) => a.ordem - b.ordem);
+    const max = d3.max(muns(), r => +r.votos) || 1;
+    const h = el('div', 'bg-row h');
+    h.append(el('span', null, 'Município'), el('span', 'tk', ''), el('span', 'r', 'Votos'), el('span', 'r', '% válidos'), el('span', 'r', 'Posição'));
+    box.append(h);
+    rows.forEach(r => {
+      const row = el('div', 'bg-row'); row.dataset.m = r.municipio;
+      const tk = el('div', 'bg-track tk'); const f = el('div', 'bg-fill'); f.style.width = (100 * r.votos / max) + '%'; tk.append(f);
+      const pos = el('span', 'r'); pos.append(mk(el('span', null, r.posicao), 'posicao', r.municipio), document.createTextNode('ª'));
+      row.append(el('span', 'nm', r.municipio), tk, mk(el('span', 'r', nf.format(+r.votos)), 'votos', r.municipio), el('span', 'r', pf(r.pct)), pos);
+      box.append(row);
+    });
+    const tip = el('div', 'bg-tip'); tip.hidden = true; box.append(tip);
+    const byName = Object.fromEntries(rows.map(r => [r.municipio, r]));
+    box.onpointermove = ev => {
+      const rowEl = ev.target.closest('.bg-row[data-m]');
+      if (!rowEl) { tip.hidden = true; return; }
+      const r = byName[rowEl.dataset.m];
+      tip.replaceChildren(el('strong', null, r.municipio), el('div', null, `${nf.format(+r.votos)} votos (${pf(r.pct)} dos válidos)`), el('div', null, `Posição: ${r.posicao}ª de ${nf.format(+r.candidatos_com_voto)}`), el('div', null, `Válidos para dep. federal: ${nf.format(+r.validos_cargo)}`), el('div', null, `Eleitores aptos: ${nf.format(+r.aptos)}`));
+      tip.hidden = false;
+      const bb = box.getBoundingClientRect();
+      let x = ev.clientX - bb.left + 14; if (x + 250 > bb.width) x -= 280;
+      tip.style.left = Math.max(0, x) + 'px'; tip.style.top = (ev.clientY - bb.top + 14) + 'px';
+    };
+    box.onpointerleave = () => { tip.hidden = true; };
+  });
+}
+</script>

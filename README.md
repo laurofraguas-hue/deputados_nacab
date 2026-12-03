@@ -16,3 +16,8 @@ TSE, Portal de Dados Abertos (arquivos gerados em 28/11/2026):
 ## Critérios
 - % dos válidos = votos nominais do candidato ÷ votos válidos do cargo (nominais + legenda).
 - "Ervália Muriaé" tratado como dois municípios: Ervália e Muriaé.
+
+## Dashboard Bella Gonçalves
+https://claude.ai/artifact/3HEk6vEvoDytw1BNBYW9MU
+- `dados/bella_goncalves_2026.csv`: votos dela em MG e nos 19 municípios (recorte de `votacao_deputados_mg_2026.csv`)
+- `dashboard/bella_goncalves.html`: código da página, com seleção de municípios
